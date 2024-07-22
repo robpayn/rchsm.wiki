@@ -12,3 +12,9 @@ install_github(
   force = TRUE
 )
 ```
+
+An invalid authentication token will prevent this package from installing directly from Github, even though it is a public project. An invalid PAT from Github can be quickly disabled as follows.
+
+```
+Sys.unsetenv("GITHUB_PAT")
+```
